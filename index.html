@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebSocket Pastebin</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <h2>WebSocket Pastebin</h2>
+
+    <div>
+        Status: <span id="status">Disconnected</span>
+    </div>
+
+    <!-- texten som delas mellan connections -->
+    <textarea id="text" placeholder="Skriv text här..."></textarea>
+
+    <br>
+    <button id="connectBtn">Connect</button>
+    <button id="reconnectBtn">Reconnect</button>
+    <button id="logoutBtn">Logout</button>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
