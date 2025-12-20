@@ -1,24 +1,84 @@
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
 body {
     font-family: sans-serif;
-    padding: 0px;
     background-image: url("img/board.jpg");
-    background-size: cover; /* fyller hela skärmen */
-    background-position: center; /* centrerad */
-    background-repeat: no-repeat; /* ingen looping */
-    min-height: 100vh;;
+    background-size: cover;/* fyller hela skärmen */
+    background-position: center;/* centrerad */
+    background-repeat: no-repeat;/* ingen looping */
+    min-height: 100vh;
+}
 
+.page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.card {
+    width: 520px;
+    max-width: 95vw;
+    background: black;/* mörk box över bakgrunden */
+    color: white;
+    padding: 18px;
+    border-radius: 10px;
+}
+
+/* rubrik */
+.card h2 {
+    margin: 0 0 10px 0;
+}
+
+.status-row {
+    margin-bottom: 10px;
+}
+
+.login-box {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.login-box input {
+    padding: 8px;
+    border-radius: 6px;
+    border: none;
+    width: 100%;
+}
+
+.login-box button {
+    padding: 8px 12px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
 }
 
 textarea {
     width: 100%;
-    height: 200px;
-    margin-top: 10px;
+    height: 220px;
     padding: 10px;
-    font-size: 14px;
+    border-radius: 8px;
+    border: none;
+    resize: vertical;
+    box-sizing: border-box;
+    margin-bottom: 10px;
 }
 
-button {
-    margin-top: 10px;
-    margin-right: 5px;
+.btn-row {
+    display: flex;
+    gap: 10px;
+    justify-content: center; /* knappar i mitten */
+}
+
+.btn-row button {
     padding: 8px 12px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
 }

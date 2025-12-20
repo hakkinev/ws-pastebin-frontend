@@ -9,19 +9,30 @@
 </head>
 
 <body>
-    <h2>WebSocket Pastebin</h2>
 
-    <div>
-        Status: <span id="status">Disconnected</span>
+    <div class="page">
+        <div class="card">
+            <h2>WebSocket Pastebin</h2>
+
+            <div class="status-row">
+                Status: <span id="status">Disconnected</span>
+            </div>
+
+            <div id="loginBox" class="login-box">
+                <input id="email" type="text" placeholder="Email">
+                <input id="password" type="password" placeholder="Password">
+                <button id="loginBtn">Login</button>
+            </div>
+
+            <textarea id="text" placeholder="Skriv text här..."></textarea>
+
+            <div class="btn-row">
+                <button id="connectBtn">Connect</button>
+                <button id="reconnectBtn">Reconnect</button>
+                <button id="logoutBtn">Logout</button>
+            </div>
+        </div>
     </div>
-
-    <!-- texten som delas mellan connections -->
-    <textarea id="text" placeholder="Skriv text här..."></textarea>
-
-    <br>
-    <button id="connectBtn">Connect</button>
-    <button id="reconnectBtn">Reconnect</button>
-    <button id="logoutBtn">Logout</button>
 
     <script src="app.js"></script>
 </body>
