@@ -1,7 +1,10 @@
 body {
     font-family: sans-serif;
-    background: white;
     padding: 20px;
+    background-image: url("img/board.jpg");
+    background-size: cover; /* fyller hela skärmen */
+    background-position: center; /* centrerad */
+    background-repeat: no-repeat; /* ingen looping */
 }
 
 textarea {
