@@ -5,6 +5,7 @@ body {
     background-size: cover; /* fyller hela skärmen */
     background-position: center; /* centrerad */
     background-repeat: no-repeat; /* ingen looping */
+    min-height: 100vh;;
 
 }
 
